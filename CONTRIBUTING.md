@@ -1,0 +1,3 @@
+# Contributing / Participer
+
+Open an issue with scope and acceptance criteria, then a focused PR with local test evidence. Only authorized original or attributed material; fictional test data only. Do not include real memory exports, personal data, tokens, private keys, confidential designs, or hardware control. Review rights, security and contract compatibility before merging. / Ouvrez une issue avec périmètre et critères, puis une PR ciblée avec résultats de tests. Contenus autorisés et attribués, données fictives uniquement. Aucun export réel de mémoire, donnée personnelle, jeton, clé privée, plan confidentiel ni commande matérielle. Revue droits, sécurité et compatibilité avant fusion.

@@ -1,5 +1,9 @@
 # ICIK Robot Brain Package
 
+![Illustration conceptuelle ICIK Robot Brain package / Concept artwork](assets/brain-package-hero.png)
+
+*Concept illustration only; no operational product or security guarantee. / Illustration conceptuelle, sans produit opérationnel ni garantie de sécurité.*
+
 **Portable digital brain specifications / Spécifications du cerveau numérique portable**
 
 [English](#english) · [Français](#français)
@@ -32,6 +36,22 @@ Proposez vos besoins via les [Issues GitHub](https://github.com/Icikonshop/icik-
 
 Présentation publique en phase initiale. Aucun format implémenté, service de transfert ni compatibilité certifiée n'est annoncé. L'implémentation propriétaire de l'application reste privée. Aucun partenariat fabricant n'est annoncé. Les licences restent en étude ; aucune licence open source n'est accordée.
 
+## Prototype / Brouillon v0.1.0
+
+Draft v0.1.0 adds a JSON Schema and validation CLI for an entirely fictional manifest. It lists placeholder section names, a synthetic identifier, and an explicitly non-applicable synthetic consent status. It contains no memory, personality, preferences, credentials or encryption material. Shape validation is not consent, integrity protection, encryption or import/export authorization.
+
+Le brouillon v0.1.0 ajoute un schéma JSON et un validateur CLI de manifeste entièrement fictif. Il contient des noms de sections factices, un identifiant synthétique et un statut de consentement non applicable. Aucune mémoire, personnalité, préférence, clé ou donnée de chiffrement. La validation de forme ne vaut ni consentement, ni intégrité, ni chiffrement, ni autorisation de transfert.
+
+Use an isolated Python environment / Utiliser un environnement Python isolé :
+
+```sh
+python -m pip install -r requirements.txt
+python validate_manifest.py examples/demo-manifest.json
+python -m unittest discover -s tests -v
+```
+
+[Local licensing / Licences](LICENSING.md) · [Roadmap](ROADMAP.md) · [Changelog](CHANGELOG.md)
+
 ## Related projects / Projets associés
 
 - [ICIK Robot Brain SDK](https://github.com/Icikonshop/icik-robot-brain-sdk)
@@ -49,4 +69,4 @@ Présentation publique en phase initiale. Aucun format implémenté, service de 
 - [SAFETY](https://github.com/Icikonshop/icik-robotics-community/blob/main/SAFETY.md)
 - [PARTNERSHIPS](https://github.com/Icikonshop/icik-robotics-community/blob/main/PARTNERSHIPS.md)
 
-© 2026 Icikonshop SASU. All rights reserved / Tous droits réservés.
+© 2026–2027 Icikonshop SASU. See / Voir [LICENSING.md](LICENSING.md).

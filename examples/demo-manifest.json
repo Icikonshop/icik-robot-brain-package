@@ -1,0 +1,7 @@
+{
+  "schema_version": "0.1.0",
+  "package_id": "demo-sample",
+  "mode": "synthetic-only",
+  "sections": ["preferences-placeholder", "memory-placeholder"],
+  "consent_status": "not-applicable-synthetic"
+}
