@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "ICIK fictional Brain Package manifest — draft 0.1.0",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "package_id", "mode", "sections", "consent_status"],
+  "properties": {
+    "schema_version": {"const": "0.1.0"},
+    "package_id": {"type": "string", "pattern": "^demo-[a-z0-9-]{1,48}$"},
+    "mode": {"const": "synthetic-only"},
+    "sections": {"type": "array", "uniqueItems": true, "minItems": 1,
+      "items": {"enum": ["preferences-placeholder", "personality-placeholder", "memory-placeholder"]}},
+    "consent_status": {"const": "not-applicable-synthetic"}
+  }
+}
